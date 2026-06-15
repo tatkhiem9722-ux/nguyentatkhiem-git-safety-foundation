@@ -4,7 +4,7 @@ Dưới đây là phiên bản viết lại theo đúng cấu trúc **M1 → M3*
 
 ## 1. Thông tin cá nhân
 
-* **Họ và tên học viên:** Nguyễn Hữu Sang
+* **Họ và tên học viên:** Nguyễn Tất Khiêm
 * **Trạng thái:** Đã hoàn thành 02 chứng chỉ Microsoft Learn.
 
 ---

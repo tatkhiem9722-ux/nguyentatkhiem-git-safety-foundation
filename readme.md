@@ -1,7 +1,7 @@
 Dưới đây là phiên bản viết lại theo đúng cấu trúc **M1 → M3** của dự án Git Safety Foundation:
 
 # BÁO CÁO HOÀN THÀNH PROJECT: GIT SAFETY FOUNDATION
-
+ 
 ## 1. Thông tin cá nhân
 
 * **Họ và tên học viên:** Nguyễn Tất Khiêm
